@@ -1,6 +1,6 @@
 # Robotic-Desk-Arm---Cyclodial-drives
 
-# Project Description
+# Project Reflection
 
 Designing this arm taught me to think about a machine as a system. Working with cycloidal drives showed me how gear reduction trades speed for torque, and why small clearances matter when parts have to move against each other.
 
